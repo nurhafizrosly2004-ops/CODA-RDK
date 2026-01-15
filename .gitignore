@@ -1,0 +1,6 @@
+﻿*.onnx
+__pycache__/
+coda_env/
+*.zip
+Wedding_Raw/
+FormalEventDataset/

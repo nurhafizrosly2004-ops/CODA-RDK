@@ -1,0 +1,5 @@
+path: C:/Users/CUTe/Desktop/CODA/dataset
+train: images/train
+val: images/val
+names: ['Baju Melayu', 'Sampin', 'Songkok', 'Baju Kebaya', 'Sandal']
+nc: 5
